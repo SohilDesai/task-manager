@@ -1,0 +1,45 @@
+/* globals.css
+   Tailwind v4 imports as one line — no tailwind.config.js needed for
+   basic setups. Custom tokens declared in @theme below become real
+   Tailwind classes right away — e.g. --color-ink turns into text-ink,
+   bg-ink, border-ink, etc. */
+@import "tailwindcss";
+
+/* Palette + type for the "ledger" direction: cool gray canvas instead
+   of pure white, steel navy for actions, and green/red kept strictly
+   for status meaning (done / delete) so color always means something
+   instead of just decorating. */
+@theme {
+  --color-canvas: #eef1f5;
+  --color-surface: #ffffff;
+  --color-surface-alt: #f6f8fa;
+  --color-ink: #182233;
+  --color-muted: #5b6472;
+  --color-line: #dce1e8;
+  --color-accent: #1d4e89;
+  --color-accent-soft: #e4ecf5;
+  --color-positive: #16794f;
+  --color-positive-soft: #e1f3ea;
+  --color-danger: #b3261e;
+  --color-danger-soft: #fbe9e8;
+
+  /* serif for the page heading (gives it a report/ledger feel),
+     monospace for anything numeric so counts read as data, system
+     sans for everything else */
+  --font-display: ui-serif, Georgia, "Times New Roman", serif;
+  --font-body: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-data: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+}
+
+body {
+  background-color: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+}
+
+/* keeping a visible focus ring globally so nothing in this app is
+   silently unreachable by keyboard */
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
