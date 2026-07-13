@@ -1,5 +1,8 @@
 # Task Ledger
 
+<img width="1440" height="811" alt="Screenshot 2026-07-12 at 9 48 30 PM" src="https://github.com/user-attachments/assets/737650b0-9172-4964-88ee-3c0d62a25b7b" />
+
+
 A personal task manager built with **Next.js 16**, **React 19**, and **Tailwind CSS v4** for Project 10 
 
 ## Design direction
